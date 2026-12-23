@@ -1,0 +1,14 @@
+{
+  "name": "peters-plugins",
+  "description": "Small, simple mods for Claude Code by Peter.",
+  "owner": {
+    "name": "Peter"
+  },
+  "plugins": [
+    {
+      "name": "peters-super-simple-usage-bar",
+      "source": "./",
+      "description": "One quiet line above the prompt showing how much of your 5-hour, weekly and Fable limits is left, with time to reset and five styles to pick from."
+    }
+  ]
+}

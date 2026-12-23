@@ -1,0 +1,18 @@
+{
+  "name": "peters-super-simple-usage-bar",
+  "displayName": "Peter's Super Simple Usage Bar",
+  "version": "1.0.0",
+  "description": "One quiet line above the prompt showing how much of your 5-hour, weekly and Fable limits is left, with time to reset and five styles to pick from.",
+  "author": {
+    "name": "Peter"
+  },
+  "license": "MIT",
+  "keywords": [
+    "usage",
+    "rate-limit",
+    "limits",
+    "mod"
+  ],
+  "types": "./types/index.d.ts",
+  "repository": "https://github.com/hyeonginju/peters-super-simple-usage-bar"
+}
